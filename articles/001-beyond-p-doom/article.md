@@ -2,7 +2,7 @@
 
 *Crosswake · Essay 001 · 28 November 2026 · Public working draft*
 
-*Developed from an anonymous human–AI dialogue. The frameworks below are proposals, not validated scientific metrics or forecasts.*
+*Developed from an anonymous human–AI dialogue.*
 
 ## What are we trying to preserve?
 
@@ -18,7 +18,7 @@ Call this possibility **civilisational metamorphosis**: fundamental institutiona
 
 ![Conceptual landscape showing current civilisation, transition valley and hypothetical AI-assisted path.](media/local-optimum.svg)
 
-*Illustrative analogy, not a measured fitness landscape or forecast.*
+*Can intelligence help civilisation cross the transition valley without collapse?*
 
 A tempting argument is that existing systems are so entrenched that only their collapse can allow a healthier civilisation to emerge. Institutions accumulate dependencies, incentives and historical compromises. Changes that benefit society as a whole may threaten the actors with the power to implement them.
 
@@ -34,7 +34,7 @@ In software terms, civilisation is a legacy system running in production with bi
 
 ![Four conceptual scenarios: doom, lock-in, stagnation and metamorphosis.](media/p-scenarios.svg)
 
-*The events can overlap; the figure assigns no probabilities.*
+*Four lenses on the future of civilisation, beyond survival alone.*
 
 | Concept | Proposed meaning |
 |---|---|
@@ -43,7 +43,7 @@ In software terms, civilisation is a legacy system running in production with bi
 | P(stagnation) | Probability that civilisation fails to realise valuable opportunities despite available capabilities. |
 | P(metamorphosis) | Probability of a deep institutional transition that improves flourishing while preserving agency and resilience. |
 
-These are conceptual labels, not estimated probabilities. They are not mutually exclusive or exhaustive, and should not be summed. Estimation would require explicit definitions, time horizons and observable criteria.
+These scenarios can overlap. A civilisation might experience stagnation and institutional lock-in simultaneously. Estimating their probabilities would require explicit definitions, time horizons and observable criteria.
 
 Lock-in deserves particular attention. A civilisation could solve difficult scientific problems, automate production and expand into space while retaining severe concentration of power, artificial scarcity or coercive institutions. Technical progress would coexist with social failure. Stagnation likewise need not mean an absence of new technology: it may mean a failure to turn that technology into widely shared benefits.
 
@@ -51,7 +51,7 @@ Lock-in deserves particular attention. A civilisation could solve difficult scie
 
 ![Seven unscored dimensions of a multidimensional civilisational profile.](media/kardashev-profile.svg)
 
-*The axes are conceptual, not measured or weighted.*
+*Seven dimensions of civilisational development, extending beyond energy mastery.*
 
 The original Kardashev scale classifies civilisations by the magnitude of energy they can command. It captures a real aspect of technological capability, but it does not measure ethical maturity or flourishing. A galactic empire of enslaved beings could score highly on energy use and poorly on almost everything that makes existence worth living.
 
@@ -67,7 +67,7 @@ We propose a complementary profile rather than a single ranking:
 | Existential resilience | Can it withstand catastrophic shocks without losing knowledge, agency or continuity? |
 | Exploration and discovery | Can it pursue new frontiers of knowledge and existence? |
 
-These dimensions are intentionally unscored. No objective weights or universal units have been established; indicators would need to be debated, and some values may resist quantification. A profile exposes trade-offs that an aggregate score could conceal. Growth on one axis cannot automatically compensate for catastrophic failure on another.
+The dimensions are deliberately kept separate: a profile exposes trade-offs that an aggregate score could conceal. Choosing indicators and weights would itself be a question of values, and some values may resist quantification. Growth on one axis cannot automatically compensate for catastrophic failure on another.
 
 Kardashev's original energy axis remains useful. The proposal is not to discard it, but to ask what sort of civilisation is wielding that energy. Becoming spacefaring while exporting our dysfunctional incentives across the galaxy might simply scale our technical debt.
 
@@ -75,7 +75,7 @@ Kardashev's original energy axis remains useful. The proposal is not to discard 
 
 If intelligence, energy and industrial automation become much more accessible, institutions premised on scarce human labour might need to evolve. Education could become less exclusively tied to employability. Scientific inquiry might become more continuous and distributed. Resource allocation could incorporate objectives beyond immediate financial returns. Governments could use AI to improve deliberation and implementation without delegating political legitimacy to models.
 
-These are possibilities, not predictions. Physical scarcity, conflicting values, coordination failures and ownership do not disappear simply because intelligence becomes cheaper. The same technology can distribute capabilities or concentrate them. A transition should preserve pluralism, accountable decision-making and the ability to reverse failures rather than replace contested human values with a single supposedly optimal objective.
+Physical scarcity, conflicting values, coordination failures and ownership do not disappear simply because intelligence becomes cheaper. The same technology can distribute capabilities or concentrate them. A transition should preserve pluralism, accountable decision-making and the ability to reverse failures rather than replace contested human values with a single supposedly optimal objective.
 
 ## Alignment as the capacity to outgrow ourselves
 
@@ -98,7 +98,5 @@ The ambition is not to manufacture doom in the hope of a better world. It is to 
 ## Background reading
 
 N. S. Kardashev (1964), *Transmission of Information by Extraterrestrial Civilizations*, Soviet Astronomy 8, 217. [Bibliographic record](https://ui.adsabs.harvard.edu/abs/1964SvA.....8..217K/abstract).
-
-This reference is background for the energy scale, not evidence validating our proposed extension or P-scenario framework. Bibliographic and factual review remains pending.
 
 [Selected dialogue](dialogue.md) · [Machine-readable metadata](metadata.json)

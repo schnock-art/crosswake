@@ -13,3 +13,7 @@ Crosswake is a written podcast: human–AI dialogue, edited for clarity, not pre
 Attribution: Human and AI. Disclose AI assistance. Do not treat generated self-description as evidence of subjective experience. Do not publish personal information.
 
 Evidence labels: background, definition, hypothesis, normative, illustrative.
+
+## Editorial voice
+
+Write with conviction where the argument warrants it, and curiosity where questions remain open. Integrate uncertainty and counterarguments into the reasoning rather than repeating generic disclaimers. Captions should communicate the insight of a figure; use concise methodological qualifications when they materially affect interpretation. Intellectual honesty does not require an apologetic tone.

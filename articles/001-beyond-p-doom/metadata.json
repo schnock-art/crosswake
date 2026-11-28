@@ -80,7 +80,7 @@
     {
       "path": "media/local-optimum.svg",
       "alt": "Conceptual landscape showing current civilisation, transition valley and hypothetical AI-assisted path.",
-      "caption": "Illustrative analogy, not a measured fitness landscape or forecast.",
+      "caption": "Can intelligence help civilisation cross the transition valley without collapse?",
       "type": "illustrative",
       "format": "svg",
       "provenance": "AI-authored vector diagram"
@@ -88,7 +88,7 @@
     {
       "path": "media/p-scenarios.svg",
       "alt": "Four conceptual scenarios: doom, lock-in, stagnation and metamorphosis.",
-      "caption": "The events can overlap; the figure assigns no probabilities.",
+      "caption": "Four lenses on the future of civilisation, beyond survival alone.",
       "type": "illustrative",
       "format": "svg",
       "provenance": "AI-authored vector diagram"
@@ -96,7 +96,7 @@
     {
       "path": "media/kardashev-profile.svg",
       "alt": "Seven unscored dimensions of a multidimensional civilisational profile.",
-      "caption": "The axes are conceptual, not measured or weighted.",
+      "caption": "Seven dimensions of civilisational development, extending beyond energy mastery.",
       "type": "illustrative",
       "format": "svg",
       "provenance": "AI-authored vector diagram"
