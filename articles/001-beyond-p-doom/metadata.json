@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "001-beyond-p-doom",
+  "title": "Beyond P(Doom): Civilisational Metamorphosis and a Multidimensional Kardashev Scale",
+  "language": "en",
+  "created": "2026-11-28",
+  "status": "public-working-draft",
+  "provenance": {
+    "type": "human-ai-dialogue",
+    "attribution": [
+      "Human",
+      "AI"
+    ],
+    "selected_excerpts": "dialogue.md",
+    "essay": "article.md",
+    "final_editorial_approval": false
+  },
+  "concepts": [
+    "civilisational-metamorphosis",
+    "institutional-lock-in",
+    "multidimensional-kardashev",
+    "human-agency",
+    "p-doom",
+    "p-stagnation"
+  ],
+  "propositions": [
+    {
+      "type": "normative",
+      "text": "Preserving humanity and its agency should take precedence over preserving a specific institutional arrangement."
+    },
+    {
+      "type": "hypothesis",
+      "text": "AI could enable fundamental institutional reform without catastrophic collapse."
+    },
+    {
+      "type": "definition",
+      "text": "Civilisational metamorphosis is fundamental institutional change compatible with human flourishing and agency."
+    },
+    {
+      "type": "illustrative",
+      "text": "P(doom), P(lock-in), P(stagnation), and P(metamorphosis) are overlapping conceptual events, not estimated probabilities."
+    },
+    {
+      "type": "illustrative",
+      "text": "A multidimensional civilisation profile can complement the energy-based Kardashev scale."
+    }
+  ],
+  "counterarguments": [
+    "Collapse can destroy infrastructure and knowledge while strengthening coercive actors.",
+    "Abundant intelligence does not eliminate scarcity or value disagreements.",
+    "Metrics can obscure plural values and trade-offs.",
+    "AI may consolidate power."
+  ],
+  "dimensions": [
+    "energy-mastery",
+    "collective-intelligence",
+    "individual-freedom-and-flourishing",
+    "coordination-without-coercion",
+    "ecological-sustainability",
+    "existential-resilience",
+    "exploration-and-discovery"
+  ],
+  "open_questions": [
+    "Which reforms require discontinuity?",
+    "How can plural values inform indicators?",
+    "How can AI-assisted governance remain accountable and reversible?",
+    "How can harmful lock-in be detected early?",
+    "Which safeguards should constrain transitions?"
+  ],
+  "references": [
+    {
+      "author": "N. S. Kardashev",
+      "year": 1964,
+      "title": "Transmission of Information by Extraterrestrial Civilizations",
+      "url": "https://ui.adsabs.harvard.edu/abs/1964SvA.....8..217K/abstract",
+      "role": "background; verification pending"
+    }
+  ]
+}

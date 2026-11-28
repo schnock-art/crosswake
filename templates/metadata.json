@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "",
+  "title": "",
+  "language": "en",
+  "created": "",
+  "status": "draft",
+  "provenance": {
+    "type": "human-ai-dialogue",
+    "attribution": [
+      "Human",
+      "AI"
+    ],
+    "selected_excerpts": "dialogue.md",
+    "essay": "article.md",
+    "final_editorial_approval": false
+  },
+  "concepts": [],
+  "propositions": [],
+  "counterarguments": [],
+  "open_questions": [],
+  "references": []
+}

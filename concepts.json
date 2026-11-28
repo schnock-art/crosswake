@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "nodes": [
+    {
+      "id": "civilisational-metamorphosis",
+      "label": "Civilisational metamorphosis"
+    },
+    {
+      "id": "institutional-lock-in",
+      "label": "Institutional lock-in"
+    },
+    {
+      "id": "multidimensional-kardashev",
+      "label": "Multidimensional Kardashev scale"
+    },
+    {
+      "id": "human-agency",
+      "label": "Human agency"
+    },
+    {
+      "id": "p-doom",
+      "label": "P(doom)"
+    },
+    {
+      "id": "p-stagnation",
+      "label": "P(stagnation)"
+    }
+  ],
+  "edges": [
+    {
+      "source": "civilisational-metamorphosis",
+      "relation": "requires-preservation-of",
+      "target": "human-agency"
+    },
+    {
+      "source": "institutional-lock-in",
+      "relation": "may-undermine",
+      "target": "human-agency"
+    },
+    {
+      "source": "civilisational-metamorphosis",
+      "relation": "may-counteract",
+      "target": "institutional-lock-in"
+    },
+    {
+      "source": "multidimensional-kardashev",
+      "relation": "includes",
+      "target": "human-agency"
+    },
+    {
+      "source": "p-doom",
+      "relation": "contrasts-with",
+      "target": "civilisational-metamorphosis"
+    },
+    {
+      "source": "p-stagnation",
+      "relation": "contrasts-with",
+      "target": "civilisational-metamorphosis"
+    }
+  ],
+  "article_index": [
+    {
+      "id": "001-beyond-p-doom",
+      "metadata": "articles/001-beyond-p-doom/metadata.json"
+    }
+  ]
+}
