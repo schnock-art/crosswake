@@ -16,6 +16,10 @@ Call this possibility **civilisational metamorphosis**: fundamental institutiona
 
 ## Doom is not a prerequisite for renewal
 
+![Conceptual landscape showing current civilisation, transition valley and hypothetical AI-assisted path.](media/local-optimum.svg)
+
+*Illustrative analogy, not a measured fitness landscape or forecast.*
+
 A tempting argument is that existing systems are so entrenched that only their collapse can allow a healthier civilisation to emerge. Institutions accumulate dependencies, incentives and historical compromises. Changes that benefit society as a whole may threaten the actors with the power to implement them.
 
 From an optimisation perspective, this resembles a local optimum. Incremental improvements might be available while a superior configuration remains inaccessible without a costly transition. But the analogy has limits: there is no single agreed civilisational fitness function, and people are not interchangeable units in an optimisation problem.
@@ -27,6 +31,10 @@ A better question is whether new capabilities can help us cross institutional ba
 In software terms, civilisation is a legacy system running in production with billions of users, undocumented dependencies and no global staging environment. A complete rewrite is tempting. Turning off production is less appealing.
 
 ## Beyond a single probability
+
+![Four conceptual scenarios: doom, lock-in, stagnation and metamorphosis.](media/p-scenarios.svg)
+
+*The events can overlap; the figure assigns no probabilities.*
 
 | Concept | Proposed meaning |
 |---|---|
@@ -40,6 +48,10 @@ These are conceptual labels, not estimated probabilities. They are not mutually 
 Lock-in deserves particular attention. A civilisation could solve difficult scientific problems, automate production and expand into space while retaining severe concentration of power, artificial scarcity or coercive institutions. Technical progress would coexist with social failure. Stagnation likewise need not mean an absence of new technology: it may mean a failure to turn that technology into widely shared benefits.
 
 ## A multidimensional Kardashev scale
+
+![Seven unscored dimensions of a multidimensional civilisational profile.](media/kardashev-profile.svg)
+
+*The axes are conceptual, not measured or weighted.*
 
 The original Kardashev scale classifies civilisations by the magnitude of energy they can command. It captures a real aspect of technological capability, but it does not measure ethical maturity or flourishing. A galactic empire of enslaved beings could score highly on energy use and poorly on almost everything that makes existence worth living.
 

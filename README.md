@@ -14,4 +14,8 @@ Each essay pairs a standalone Markdown article with selected anonymous dialogue 
 
 **Different Benches** is a proposed recurring series on intelligence across substrates and scales.
 
-Drafts are publicly visible. No website has been deployed and no reuse licence selected.
+Drafts are publicly visible. No standalone website has been deployed.
+
+## Licensing
+
+Original essays, dialogue excerpts, and editorial illustrations are offered under [CC BY 4.0](LICENSE), to the extent copyright or similar rights exist and Crosswake contributors can license them. Attribution: **Crosswake (Human–AI dialogue)**, with a link to the source and an indication of changes. Third-party references retain their own rights. Code, templates and structured metadata (including the concept graph) are offered under the [MIT License](LICENSE-CODE). Editorial material embedded in structured metadata is also available under CC BY 4.0.

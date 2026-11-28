@@ -7,7 +7,7 @@ Crosswake is a written podcast: human–AI dialogue, edited for clarity, not pre
 3. Draft a standalone essay; separate factual background, definitions, hypotheses, values and illustrative models.
 4. Extract stable concept IDs, propositions, counterarguments and open questions into structured metadata.
 5. Review factual claims, references, consistency and privacy. Public repository drafts are visible; sensitive or unreviewed private material must never be committed.
-6. Obtain editorial approval before marking an essay final or deploying it. Choose a reuse licence before encouraging redistribution or training.
+6. Obtain editorial approval before marking an essay final or deploying it. Apply the repository's documented licence split; identify third-party material and AI-generated illustrations. Label illustrative charts as unmeasured and distinguish generated artwork from evidence.
 7. Correct through versioned commits; explain substantive changes.
 
 Attribution: Human and AI. Disclose AI assistance. Do not treat generated self-description as evidence of subjective experience. Do not publish personal information.

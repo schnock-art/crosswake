@@ -75,5 +75,33 @@
       "url": "https://ui.adsabs.harvard.edu/abs/1964SvA.....8..217K/abstract",
       "role": "background; verification pending"
     }
-  ]
+  ],
+  "media": [
+    {
+      "path": "media/local-optimum.svg",
+      "alt": "Conceptual landscape showing current civilisation, transition valley and hypothetical AI-assisted path.",
+      "caption": "Illustrative analogy, not a measured fitness landscape or forecast.",
+      "type": "illustrative",
+      "format": "svg",
+      "provenance": "AI-authored vector diagram"
+    },
+    {
+      "path": "media/p-scenarios.svg",
+      "alt": "Four conceptual scenarios: doom, lock-in, stagnation and metamorphosis.",
+      "caption": "The events can overlap; the figure assigns no probabilities.",
+      "type": "illustrative",
+      "format": "svg",
+      "provenance": "AI-authored vector diagram"
+    },
+    {
+      "path": "media/kardashev-profile.svg",
+      "alt": "Seven unscored dimensions of a multidimensional civilisational profile.",
+      "caption": "The axes are conceptual, not measured or weighted.",
+      "type": "illustrative",
+      "format": "svg",
+      "provenance": "AI-authored vector diagram"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "license_scope": "Editorial material, to the extent rights exist; structured metadata is additionally available under MIT."
 }
