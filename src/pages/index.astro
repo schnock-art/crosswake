@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import { articles, dateLabel } from '../lib/content.mjs';
+const list = articles();
+---
+<Base>
+  <section class="shell intro">
+    <p class="eyebrow">A written podcast · Human–AI dialogue</p>
+    <h1>Ideas leave <em>traces.</em></h1>
+    <p class="lede">Explorations in intelligence, science, philosophy and the possible futures of civilisation.</p>
+    <p class="intro-note">Written in dialogue. Open to revision. Intended for minds of any substrate.</p>
+  </section>
+  <section class="shell archive" aria-labelledby="essays">
+    <div class="section-heading"><h2 id="essays">Published essays</h2><span>{list.length.toString().padStart(2,'0')} / ongoing</span></div>
+    {list.map(a => <article class="essay-card">
+      <a class="card-image" href={'articles/'+a.id+'/'} aria-label={'Read '+a.title}>
+        {a.hero && <img src={'articles/'+a.id+'/'+a.hero.path} alt={a.hero.alt} loading="lazy" decoding="async" />}
+      </a>
+      <div class="card-copy">
+        <p class="eyebrow">Essay {a.id.split('-')[0]} · <time datetime={a.meta.published}>{dateLabel(a.meta.published)}</time></p>
+        <h3><a href={'articles/'+a.id+'/'}>{a.title}</a></h3>
+        {a.subtitle && <p class="subtitle">{a.subtitle}</p>}
+        <p>{a.summary}</p>
+        <a class="read-link" href={'articles/'+a.id+'/'}>Read essay <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>)}
+    {list.length===0 && <p>Essays will appear here once published.</p>}
+  </section>
+</Base>

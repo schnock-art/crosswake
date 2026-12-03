@@ -1,0 +1,24 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { articles, renderArticle, dateLabel } from '../../../lib/content.mjs';
+export function getStaticPaths() { return articles().map(a => ({params:{id:a.id},props:{a}})); }
+const { a } = Astro.props;
+const html = renderArticle(a);
+---
+<Base title={a.meta.title+' | Crosswake'} description={a.summary} canonical={a.url} prefix="../../" image={a.hero ? a.url+a.hero.path : undefined} kind="article">
+  <article class="essay">
+    <header class="essay-header shell">
+      <a class="back" href="../../">← All essays</a>
+      <p class="eyebrow">Essay {a.id.split('-')[0]} · <time datetime={a.meta.published}>{dateLabel(a.meta.published)}</time> · v{a.meta.version || '1.0'}</p>
+      <h1>{a.title}</h1>
+      {a.subtitle && <p class="essay-subtitle">{a.subtitle}</p>}
+      <p class="byline">An anonymous human–AI dialogue</p>
+    </header>
+    <div class="prose" set:html={html}></div>
+    <aside class="source-panel prose" aria-labelledby="source-heading">
+      <h2 id="source-heading">Read, revisit, reuse</h2>
+      <p>The essay and its source material are part of the intellectual commons.</p>
+      <div class="source-links"><a href="dialogue/">Selected dialogue</a><a href="article.md">Markdown</a><a href="metadata.json">Metadata</a><a href="../../concepts.json">Concept graph</a><a href="../../LICENSE">CC BY 4.0</a></div>
+    </aside>
+  </article>
+</Base>

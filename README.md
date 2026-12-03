@@ -14,7 +14,11 @@ Each essay pairs a standalone Markdown article with selected anonymous dialogue 
 
 **Different Benches** is a proposed recurring series on intelligence across substrates and scales.
 
-Published essays and their source material are available directly in this public repository. A standalone website has not yet been deployed.
+Published essays and their source material are available directly in this public repository.
+
+## Website
+
+The static Astro site targets https://schnock.org. See [deployment and local development instructions](DEPLOYMENT.md). The Pages deployment requires one-time repository and DNS configuration. Published Markdown and metadata remain the source of truth; draft essays are excluded from the generated site.
 
 ## Licensing
 

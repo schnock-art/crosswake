@@ -1,0 +1,9 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import { articles, markdown } from '../../../../lib/content.mjs';
+export function getStaticPaths() { return articles().map(a => ({params:{id:a.id},props:{a}})); }
+const { a } = Astro.props;
+---
+<Base title={'Selected dialogue | '+a.title+' | Crosswake'} canonical={a.url+'dialogue/'} prefix="../../../" description={'Selected anonymous dialogue behind '+a.title}>
+  <article class="prose dialogue"><a class="back" href="../">← Return to essay</a><div set:html={markdown.render(a.dialogue)}></div><p><a href="../dialogue.md">Read raw Markdown</a></p></article>
+</Base>

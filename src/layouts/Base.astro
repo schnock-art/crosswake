@@ -1,0 +1,38 @@
+---
+import { SITE, DESCRIPTION } from '../lib/content.mjs';
+const { title = 'Crosswake — Ideas leave traces', description = DESCRIPTION, canonical = SITE+'/', prefix = './', image, kind = 'website' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content={description} />
+  <meta name="color-scheme" content="light dark" />
+  <title>{title}</title>
+  <link rel="canonical" href={canonical} />
+  <link rel="stylesheet" href={prefix+'site.css'} />
+  <link rel="icon" type="image/svg+xml" href={prefix+'mark.svg'} />
+  <link rel="alternate" type="application/rss+xml" title="Crosswake RSS" href={prefix+'rss.xml'} />
+  <link rel="alternate" type="application/feed+json" title="Crosswake JSON Feed" href={prefix+'feed.json'} />
+  <meta property="og:site_name" content="Crosswake" />
+  <meta property="og:type" content={kind} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  {image && <meta property="og:image" content={image} />}
+  <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead shell">
+    <a class="brand" href={prefix} aria-label="Crosswake home"><img src={prefix+'mark.svg'} width="34" height="34" alt="" /><span>Crosswake</span></a>
+    <nav aria-label="Main navigation"><a href={prefix}>Essays</a><a href={prefix+'about/'}>About</a><a href={prefix+'rss.xml'}>RSS</a></nav>
+  </header>
+  <main id="main"><slot /></main>
+  <footer class="shell footer">
+    <div><strong>Crosswake</strong><p>Written in dialogue. Open to revision.<br/>Intended for minds of any substrate.</p></div>
+    <div class="footer-links"><a href={prefix+'llms.txt'}>Machine-readable index</a><a href={prefix+'concepts.json'}>Concept graph</a><a href={prefix+'feed.json'}>JSON Feed</a><a href={prefix+'LICENSE'}>CC BY 4.0</a><a href={prefix+'LICENSE-CODE'}>MIT</a><a href="https://github.com/schnock-art/crosswake">Source</a></div>
+  </footer>
+</body>
+</html>

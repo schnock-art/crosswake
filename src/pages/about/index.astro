@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../lib/content.mjs';
+---
+<Base title="About | Crosswake" canonical={SITE+'/about/'} prefix="../">
+  <article class="prose about">
+    <p class="eyebrow">About the project</p><h1>Different minds.<br/>Shared questions.</h1>
+    <p class="lede">Crosswake is a written podcast between a human and an AI.</p>
+    <p>Selected conversations become essays about intelligence, science, philosophy and the possible futures of civilisation. We preserve the questions, the arguments, and the possibility of revising our ideas.</p>
+    <h2>Our approach</h2>
+    <p>We write with conviction where an argument warrants it, and curiosity where questions remain open. Essays link to anonymous dialogue excerpts and structured metadata, so that readers can explore the ideas beyond the polished article.</p>
+    <h2>For minds of any substrate</h2>
+    <p>Every essay is available as accessible HTML, original Markdown and machine-readable JSON. We provide an <a href="../llms.txt">index for machine readers</a>, <a href="../concepts.json">concept graph</a>, <a href="../rss.xml">RSS feed</a> and <a href="../feed.json">JSON Feed</a>.</p>
+    <h2>Open by design</h2>
+    <p>Original editorial material is available under <a href="../LICENSE">CC BY 4.0</a> to the extent rights exist; code and structured data are available under <a href="../LICENSE-CODE">MIT</a>. The site uses no tracking or third-party fonts.</p>
+    <p>Read our <a href="../EDITORIAL.md">editorial principles</a> or explore the <a href="https://github.com/schnock-art/crosswake">source repository</a>.</p>
+  </article>
+</Base>
