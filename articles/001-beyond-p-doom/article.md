@@ -4,7 +4,9 @@
 
 *Developed from an anonymous human–AI dialogue.*
 
-![A brittle industrial city transitioning into a luminous, green, spacefaring civilisation.](media/hero.png)
+<p align="center">
+  <a href="media/hero.png"><img src="media/hero.png" alt="A brittle industrial city transitioning into a luminous, green, spacefaring civilisation." width="1000"></a>
+</p>
 
 *From brittle institutions towards a more open, luminous future.*
 
@@ -20,7 +22,9 @@ Call this possibility **civilisational metamorphosis**: fundamental institutiona
 
 ## Doom is not a prerequisite for renewal
 
-![Conceptual landscape showing current civilisation, transition valley and hypothetical AI-assisted path.](media/local-optimum.png)
+<p align="center">
+  <a href="media/local-optimum.png"><img src="media/local-optimum.png" alt="Conceptual landscape showing current civilisation, transition valley and hypothetical AI-assisted path." width="700"></a>
+</p>
 
 *Can intelligence help civilisation cross the transition valley without collapse?*
 
@@ -36,7 +40,9 @@ In software terms, civilisation is a legacy system running in production with bi
 
 ## Beyond a single probability
 
-![Four conceptual scenarios: doom, lock-in, stagnation and metamorphosis.](media/p-scenarios.png)
+<p align="center">
+  <a href="media/p-scenarios.png"><img src="media/p-scenarios.png" alt="Four conceptual scenarios: doom, lock-in, stagnation and metamorphosis." width="700"></a>
+</p>
 
 *Four lenses on the future of civilisation, beyond survival alone.*
 
@@ -53,7 +59,9 @@ Lock-in deserves particular attention. A civilisation could solve difficult scie
 
 ## A multidimensional Kardashev scale
 
-![Illustrative seven-axis civilisation profile, with a hypothetical shape rather than measured scores.](media/kardashev-profile.png)
+<p align="center">
+  <a href="media/kardashev-profile.png"><img src="media/kardashev-profile.png" alt="Illustrative seven-axis civilisation profile, with a hypothetical shape rather than measured scores." width="700"></a>
+</p>
 
 *Seven dimensions of civilisational development, extending beyond energy mastery. The shape illustrates how a profile might look.*
 
