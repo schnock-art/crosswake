@@ -59,12 +59,6 @@ Lock-in deserves particular attention. A civilisation could solve difficult scie
 
 ## A multidimensional Kardashev scale
 
-<p align="center">
-  <a href="media/kardashev-profile.png"><img src="media/kardashev-profile.png" alt="Illustrative seven-axis civilisation profile, with a hypothetical shape rather than measured scores." width="700"></a>
-</p>
-
-*Seven dimensions of civilisational development, extending beyond energy mastery. The shape illustrates how a profile might look.*
-
 The original Kardashev scale classifies civilisations by the magnitude of energy they can command. It captures a real aspect of technological capability, but it does not measure ethical maturity or flourishing. A galactic empire of enslaved beings could score highly on energy use and poorly on almost everything that makes existence worth living.
 
 We propose a complementary profile rather than a single ranking:
@@ -78,6 +72,12 @@ We propose a complementary profile rather than a single ranking:
 | Ecological sustainability | Can civilisation maintain the systems that support life? |
 | Existential resilience | Can it withstand catastrophic shocks without losing knowledge, agency or continuity? |
 | Exploration and discovery | Can it pursue new frontiers of knowledge and existence? |
+
+<p align="center">
+  <a href="media/kardashev-profile.png"><img src="media/kardashev-profile.png" alt="Illustrative seven-axis civilisation profile, with a hypothetical shape rather than measured scores." width="700"></a>
+</p>
+
+*Seven dimensions of civilisational development, extending beyond energy mastery. The shape illustrates how a profile might look.*
 
 The dimensions are deliberately kept separate: a profile exposes trade-offs that an aggregate score could conceal. Choosing indicators and weights would itself be a question of values, and some values may resist quantification. Growth on one axis cannot automatically compensate for catastrophic failure on another.
 
