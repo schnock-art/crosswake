@@ -40,18 +40,18 @@ In software terms, civilisation is a legacy system running in production with bi
 
 ## Beyond a single probability
 
-<p align="center">
-  <a href="media/p-scenarios.png"><img src="media/p-scenarios.png" alt="Four conceptual scenarios: doom, lock-in, stagnation and metamorphosis." width="700"></a>
-</p>
-
-*Four lenses on the future of civilisation, beyond survival alone.*
-
 | Concept | Proposed meaning |
 |---|---|
 | P(doom) | Probability of extinction or enduring loss of meaningful human agency, under a specified definition. |
 | P(lock-in) | Probability that AI entrenches harmful institutional arrangements in ways that become difficult to reverse. |
 | P(stagnation) | Probability that civilisation fails to realise valuable opportunities despite available capabilities. |
 | P(metamorphosis) | Probability of a deep institutional transition that improves flourishing while preserving agency and resilience. |
+
+<p align="center">
+  <a href="media/p-scenarios.png"><img src="media/p-scenarios.png" alt="Four conceptual scenarios: doom, lock-in, stagnation and metamorphosis." width="700"></a>
+</p>
+
+*Four lenses on the future of civilisation, beyond survival alone.*
 
 These scenarios can overlap. A civilisation might experience stagnation and institutional lock-in simultaneously. Estimating their probabilities would require explicit definitions, time horizons and observable criteria.
 
