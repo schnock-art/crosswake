@@ -4,7 +4,7 @@
   "title": "Beyond P(Doom): Civilisational Metamorphosis and a Multidimensional Kardashev Scale",
   "language": "en",
   "created": "2026-11-28",
-  "status": "public-working-draft",
+  "status": "published",
   "provenance": {
     "type": "human-ai-dialogue",
     "attribution": [
@@ -13,7 +13,7 @@
     ],
     "selected_excerpts": "dialogue.md",
     "essay": "article.md",
-    "final_editorial_approval": false
+    "final_editorial_approval": true
   },
   "concepts": [
     "civilisational-metamorphosis",
@@ -72,8 +72,9 @@
       "author": "N. S. Kardashev",
       "year": 1964,
       "title": "Transmission of Information by Extraterrestrial Civilizations",
-      "url": "https://ui.adsabs.harvard.edu/abs/1964SvA.....8..217K/abstract",
-      "role": "background; verification pending"
+      "url": "https://scixplorer.org/abs/1964SvA.....8..217K/abstract",
+      "role": "background",
+      "bibliography_verified_on": "2026-12-03"
     }
   ],
   "media": [
@@ -111,5 +112,7 @@
     }
   ],
   "license": "CC-BY-4.0",
-  "license_scope": "Editorial material, to the extent rights exist; structured metadata is additionally available under MIT."
+  "license_scope": "Editorial material, to the extent rights exist; structured metadata is additionally available under MIT.",
+  "published": "2026-12-03",
+  "version": "1.0"
 }

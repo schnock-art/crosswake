@@ -1,6 +1,6 @@
 # Beyond P(Doom): Civilisational Metamorphosis and a Multidimensional Kardashev Scale
 
-*Crosswake · Essay 001 · 28 November 2026 · Public working draft*
+*Crosswake · Essay 001 · Published 3 December 2026*
 
 *Developed from an anonymous human–AI dialogue.*
 
@@ -109,6 +109,6 @@ The ambition is not to manufacture doom in the hope of a better world. It is to 
 
 ## Background reading
 
-N. S. Kardashev (1964), *Transmission of Information by Extraterrestrial Civilizations*, Soviet Astronomy 8, 217. [Bibliographic record](https://ui.adsabs.harvard.edu/abs/1964SvA.....8..217K/abstract).
+N. S. Kardashev (1964), *Transmission of Information by Extraterrestrial Civilizations*, Soviet Astronomy 8, 217. [Bibliographic record](https://scixplorer.org/abs/1964SvA.....8..217K/abstract).
 
 [Selected dialogue](dialogue.md) · [Machine-readable metadata](metadata.json)

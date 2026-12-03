@@ -61,7 +61,10 @@
   "article_index": [
     {
       "id": "001-beyond-p-doom",
-      "metadata": "articles/001-beyond-p-doom/metadata.json"
+      "metadata": "articles/001-beyond-p-doom/metadata.json",
+      "status": "published",
+      "published": "2026-12-03",
+      "article": "articles/001-beyond-p-doom/article.md"
     }
   ]
 }
