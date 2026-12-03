@@ -78,28 +78,36 @@
   ],
   "media": [
     {
-      "path": "media/local-optimum.svg",
+      "path": "media/hero.png",
+      "alt": "A brittle industrial city transitioning into a luminous, green, spacefaring civilisation.",
+      "caption": "From brittle institutions towards a more open, luminous future.",
+      "type": "hero",
+      "format": "png",
+      "provenance": "AI-generated editorial illustration"
+    },
+    {
+      "path": "media/local-optimum.png",
       "alt": "Conceptual landscape showing current civilisation, transition valley and hypothetical AI-assisted path.",
       "caption": "Can intelligence help civilisation cross the transition valley without collapse?",
       "type": "illustrative",
-      "format": "svg",
-      "provenance": "AI-authored vector diagram"
+      "format": "png",
+      "provenance": "AI-generated diagram"
     },
     {
-      "path": "media/p-scenarios.svg",
+      "path": "media/p-scenarios.png",
       "alt": "Four conceptual scenarios: doom, lock-in, stagnation and metamorphosis.",
       "caption": "Four lenses on the future of civilisation, beyond survival alone.",
       "type": "illustrative",
-      "format": "svg",
-      "provenance": "AI-authored vector diagram"
+      "format": "png",
+      "provenance": "AI-generated diagram"
     },
     {
-      "path": "media/kardashev-profile.svg",
-      "alt": "Seven unscored dimensions of a multidimensional civilisational profile.",
-      "caption": "Seven dimensions of civilisational development, extending beyond energy mastery.",
+      "path": "media/kardashev-profile.png",
+      "alt": "Illustrative seven-axis civilisation profile, with a hypothetical shape rather than measured scores.",
+      "caption": "Seven dimensions of civilisational development, extending beyond energy mastery. The shape illustrates how a profile might look.",
       "type": "illustrative",
-      "format": "svg",
-      "provenance": "AI-authored vector diagram"
+      "format": "png",
+      "provenance": "AI-generated diagram"
     }
   ],
   "license": "CC-BY-4.0",

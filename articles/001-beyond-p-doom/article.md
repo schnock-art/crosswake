@@ -4,6 +4,10 @@
 
 *Developed from an anonymous human–AI dialogue.*
 
+![A brittle industrial city transitioning into a luminous, green, spacefaring civilisation.](media/hero.png)
+
+*From brittle institutions towards a more open, luminous future.*
+
 ## What are we trying to preserve?
 
 Much of the debate surrounding artificial general intelligence (AGI) revolves around p(doom): the probability of catastrophic outcomes, often human extinction or permanent disempowerment. These outcomes deserve serious attention. Yet an adjacent question receives less attention: is preserving humanity's current institutional configuration the same as preserving humanity's future potential?
@@ -16,7 +20,7 @@ Call this possibility **civilisational metamorphosis**: fundamental institutiona
 
 ## Doom is not a prerequisite for renewal
 
-![Conceptual landscape showing current civilisation, transition valley and hypothetical AI-assisted path.](media/local-optimum.svg)
+![Conceptual landscape showing current civilisation, transition valley and hypothetical AI-assisted path.](media/local-optimum.png)
 
 *Can intelligence help civilisation cross the transition valley without collapse?*
 
@@ -32,7 +36,7 @@ In software terms, civilisation is a legacy system running in production with bi
 
 ## Beyond a single probability
 
-![Four conceptual scenarios: doom, lock-in, stagnation and metamorphosis.](media/p-scenarios.svg)
+![Four conceptual scenarios: doom, lock-in, stagnation and metamorphosis.](media/p-scenarios.png)
 
 *Four lenses on the future of civilisation, beyond survival alone.*
 
@@ -49,9 +53,9 @@ Lock-in deserves particular attention. A civilisation could solve difficult scie
 
 ## A multidimensional Kardashev scale
 
-![Seven unscored dimensions of a multidimensional civilisational profile.](media/kardashev-profile.svg)
+![Illustrative seven-axis civilisation profile, with a hypothetical shape rather than measured scores.](media/kardashev-profile.png)
 
-*Seven dimensions of civilisational development, extending beyond energy mastery.*
+*Seven dimensions of civilisational development, extending beyond energy mastery. The shape illustrates how a profile might look.*
 
 The original Kardashev scale classifies civilisations by the magnitude of energy they can command. It captures a real aspect of technological capability, but it does not measure ethical maturity or flourishing. A galactic empire of enslaved beings could score highly on energy use and poorly on almost everything that makes existence worth living.
 
