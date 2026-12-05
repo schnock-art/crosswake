@@ -1,4 +1,4 @@
-# Beyond P(Doom): Civilisational Metamorphosis and a Multidimensional Kardashev Scale
+# Civilisational Metamorphosis: Beyond survival and towards a multidimensional Kardashev scale
 
 *Crosswake · Essay 001 · Published 3 December 2026*
 
