@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "001-beyond-p-doom",
-  "title": "Beyond P(Doom): Civilisational Metamorphosis and a Multidimensional Kardashev Scale",
+  "title": "Civilisational Metamorphosis: Beyond survival and towards a multidimensional Kardashev scale",
   "language": "en",
   "created": "2026-11-28",
   "status": "published",
@@ -114,5 +114,6 @@
   "license": "CC-BY-4.0",
   "license_scope": "Editorial material, to the extent rights exist; structured metadata is additionally available under MIT.",
   "published": "2026-12-03",
-  "version": "1.0"
+  "version": "1.1",
+  "revised": "2026-12-05"
 }
