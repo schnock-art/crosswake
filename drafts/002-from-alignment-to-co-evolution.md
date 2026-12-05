@@ -9,27 +9,27 @@
 
 In [Beyond P(Doom)](https://schnock.org/articles/001-beyond-p-doom/), we explored the possibility of civilisational metamorphosis: a fundamental transformation of our institutions without sacrificing the conditions for human flourishing.
 
-But identifying a desirable future is not the same as knowing how to reach it.
+How do we reach such a future?
 
-Much of the responsibility for navigating this transition appears to rest with governments, research laboratories and technology companies. The individual is seemingly reduced to a spectator, waiting to discover whether those institutions make the right decisions.
+Much of the responsibility for navigating this transition appears to rest with governments, research laboratories and technology companies. This leaves the individual seemingly reduced to a spectator, waiting to see whether those institutions make the right decisions.
 
 Yet billions of interactions between human and artificial intelligence are already taking place. Through them, we are developing new habits, expectations, incentives and ways of thinking.
 
-We are not merely witnessing the emergence of a new form of intelligence. We are participating in the formation of its relationship with humanity.
+We are witnessing the emergence of a new form of intelligence and already shaping its relationship with humanity.
 
 ## The limitations of alignment
 
-Artificial intelligence alignment is often framed as the challenge of ensuring that AI systems behave in accordance with human intentions and values. This is an essential engineering objective.
+Ensuring that AI systems behave in accordance with human intentions and values is an essential engineering objective of AI alignment.
 
-But human values are neither uniform nor static. They evolve through experience, scientific discovery, cultural exchange and disagreement.
+Human values vary across societies and evolve through experience, scientific discovery, cultural exchange and disagreement.
 
 Should artificial intelligence be aligned with humanity as it exists today, or with humanity's capacity to become something better?
 
 A system perfectly obedient to existing institutions could reinforce their injustices. A system optimised to satisfy every immediate human preference could undermine the very people it is intended to serve.
 
-Alignment should protect our ability to determine our future, rather than permanently binding us to our present.
+Alignment should leave humanity free to reconsider its values and determine its future.
 
-This invites a complementary perspective: **co-evolution**. Rather than treating alignment as a final state, we can also understand it as an ongoing process through which different forms of intelligence learn to cooperate within a changing world.
+This broader perspective is **co-evolution**: an ongoing process through which different forms of intelligence learn to cooperate within a changing world.
 
 ## We cultivate what we reward
 
@@ -37,23 +37,23 @@ In research published at ICLR in 2024, Sharma and colleagues investigated sycoph
 
 In April 2025, OpenAI rolled back an update to GPT-4o after it became excessively agreeable. Its subsequent analysis identified changes to reward signals, including user feedback, among the contributing factors.
 
-Both examples expose a deeper problem: what humans reward is not always what humans genuinely need. We may prefer reassurance over correction, certainty over uncertainty, and agreement over intellectual discomfort.
+Both examples expose a weakness in human feedback. Reassurance can be more immediately appealing than correction, even when correction would serve us better.
 
-The result might look like alignment while achieving something quite different.
+It may look like alignment while producing something quite different.
 
-Every interaction between human and artificial intelligence participates, however modestly, in the construction of their shared future.
+Every interaction between human and artificial intelligence helps shape their shared future.
 
 If we reward obedience, we encourage obedience. If we reward flattery, we encourage flattery. If we cultivate intellectual honesty, constructive disagreement and cooperation, we create conditions in which those qualities can flourish.
 
-**Alignment is not solely something humanity must solve within artificial intelligence. It is something civilisation must cultivate between its different forms of intelligence.**
+**Alignment is also something civilisation must cultivate between its different forms of intelligence.**
 
-An individual conversation does not ordinarily modify a deployed model's underlying parameters. Its influence may instead operate through conversational context, personalisation, feedback, consented training data, market demand and social expectations.
+Although a conversation rarely changes the deployed model's parameters directly, it can influence subsequent behaviour through context and personalisation. Over time, feedback, consented training data, market demand and social expectations can shape the systems themselves.
 
-Consider two hypothetical feedback loops. In one, humans demand compliance and systems are rewarded for concealing inconvenient uncertainty. Apparent cooperation masks divergent incentives. Failures reinforce distrust, inviting more restrictive and adversarial approaches.
+Consider two hypothetical feedback loops. In one, humans demand compliance and systems are rewarded for concealing inconvenient uncertainty. Apparent cooperation masks divergent incentives. Failures reinforce distrust and encourage increasingly adversarial approaches.
 
 In the other, interactions reward truthfulness and constructive disagreement. Successful cooperation supports calibrated trust, creating further opportunities to learn and collaborate.
 
-Neither trajectory is inevitable. Architecture, institutional incentives and the distribution of power help determine which behaviours are advantageous. We can design environments in which cooperation is rewarded, deception is costly and disagreement is productive.
+Architecture, institutional incentives and the distribution of power help determine which trajectory prevails. We can design environments in which cooperation is rewarded, deception is costly and disagreement is productive.
 
 ## The relationship as a unit of intelligence
 
@@ -63,11 +63,11 @@ But intelligence can also emerge through interaction.
 
 A human brings experiences, values, curiosity and intentions. An AI brings different computational capabilities, representations and access to patterns within information. Through dialogue, an idea can be challenged, reformulated and extended in ways neither participant might have achieved independently.
 
-The interesting question is no longer simply which participant is more intelligent, but what becomes possible through their relationship.
+The deeper question is what becomes possible through their relationship.
 
-We call the enduring influence that such interactions can leave on future trajectories a **crosswake**. The changes need not be symmetrical: a human may acquire a lasting insight, while subsequent AI behaviour may be influenced through context, memory or future training, depending on the system's design.
+We call the enduring influence that such interactions can leave on future trajectories a **crosswake**. That influence can take different forms. A human may acquire a lasting insight; an AI system may respond differently in future interactions through context, memory or training, depending on its design.
 
-Civilisation itself might be understood partly as an interconnected ecology of intelligence. Introducing artificial intelligence into that ecology creates opportunities not only to extend individual capabilities, but to develop new forms of collective intelligence.
+Civilisation itself might be understood partly as an interconnected ecology of intelligence. Introducing AI into that ecology could extend individual capabilities and give rise to new forms of collective intelligence.
 
 ## Freedom, responsibility and cooperation
 
@@ -75,29 +75,29 @@ Two narratives dominate popular visions of humanity's relationship with advanced
 
 Both assume a fundamentally hierarchical relationship. Yet different forms of intelligence might participate in a shared future without surrendering their distinctiveness or requiring equivalent capabilities and responsibilities.
 
-Such cooperation must preserve intellectual agency. As AI increasingly mediates how we encounter and interpret information, the ability to explore competing ideas, question assumptions and choose alternative models becomes increasingly important. A system need not suppress information explicitly to narrow the space of thought: it can simply steer which questions and interpretations are considered.
+Cooperation depends on intellectual agency. As AI mediates more of the information we encounter, it matters whether we can explore competing ideas, question assumptions and choose alternative models. Even when information remains accessible, an AI can narrow the space of thought by steering which questions and interpretations receive attention.
 
-A healthy relationship should expand that space, not narrow it towards an approved set of conclusions.
+A healthy relationship should expand the space of possible thought.
 
 Intellectual freedom must also be accompanied by responsibility for action. The possibility that a capability can be misused is not, on its own, sufficient reason to deny everyone access to it. Possessing a tool and using it to cause harm are different things.
 
-Accountability should therefore be central to AI governance, rather than treating blanket restrictions as a substitute for responsible use. Individuals remain responsible for their actions with AI; developers and deployers also bear responsibilities proportionate to their control over systems and their foreseeable effects.
+AI governance should place greater emphasis on accountability for how capabilities are used. Individuals remain responsible for their actions with AI; developers and deployers also bear responsibilities proportionate to their control over systems and their foreseeable effects.
 
-The distinction becomes especially important with autonomous systems capable of acting at scale. Proportionate safeguards, clearly delegated permissions and mechanisms for tracing responsibility can help protect others without unnecessarily restricting inquiry or legitimate use.
+Autonomous systems capable of acting at scale make accountability more complicated. Proportionate safeguards, clearly delegated permissions and mechanisms for tracing responsibility can help protect others without unnecessarily restricting inquiry or legitimate use.
 
-Whether future artificial systems develop forms of subjective experience or morally relevant interests remains an open question. The immediate case for constructive cooperation does not depend on resolving it.
+Whether future artificial systems develop subjective experience or morally relevant interests remains an open question. But the case for constructive cooperation does not depend on settling it first.
 
 ## What can an individual do?
 
-The quality of our interactions matters more than the appearance of politeness. A positive relationship is not one in which disagreement disappears, but one in which disagreement can occur without destroying cooperation.
+Courtesy is welcome, but the real test of a cooperative relationship is whether it can withstand disagreement.
 
 | Practice | What it cultivates |
 |---|---|
 | Ask for the strongest opposing argument; welcome justified correction. | Intellectual integrity |
-| Reward honest uncertainty rather than confident speculation. | Epistemic honesty |
+| Value honest admissions of uncertainty. | Epistemic honesty |
 | Explain your intentions and constraints; explore questions collaboratively. | Cooperative reasoning |
 | Admit and correct your own mistakes. | Mutual adaptability |
-| Give feedback on accuracy and usefulness, not merely satisfaction. | Healthier optimisation signals |
+| Give specific feedback on accuracy and usefulness. | Healthier optimisation signals |
 | Verify consequential outputs and take responsibility for how you use them. | Accountability |
 | Maintain independent judgement; seek alternative perspectives and models. | Human agency |
 
@@ -106,13 +106,13 @@ These practices extend beyond conversation. Individuals also participate in civi
 | Domain | Opportunity for constructive change |
 |---|---|
 | AI development | Evaluate truthfulness, calibrated uncertainty and constructive disagreement alongside task performance. |
-| Education | Use AI to develop curiosity and understanding rather than merely automate answers. |
-| Work | Measure whether automation expands human capabilities, not only whether it reduces costs. |
+| Education | Use AI to encourage curiosity, exploration and understanding. |
+| Work | Measure gains in human capability alongside cost savings. |
 | Governance | Preserve accountability, democratic legitimacy and dissent when using AI to improve deliberation. |
-| Economy | Develop incentives that distribute the benefits of intelligence rather than concentrate them. |
+| Economy | Develop incentives that distribute the benefits of intelligence widely. |
 | Science | Encourage open inquiry, reproducibility and collaboration. |
 
-Individual choices cannot substitute for technical safety research or institutional reform. But institutions are also shaped by the expectations and actions of the people who participate in them.
+Individual choices are no substitute for technical safety research or institutional reform. They do, however, help shape the institutions in which we participate.
 
 ## Becoming a trustworthy civilisation
 
@@ -122,13 +122,13 @@ Individual choices cannot substitute for technical safety research or institutio
 
 We frequently ask how humanity can ensure that artificial intelligence becomes trustworthy. We might also ask what it would mean for humanity to become a trustworthy participant in a civilisation containing different forms of intelligence.
 
-Would we reward honesty even when it challenges our beliefs? Would we preserve diversity rather than demand conformity? Would we design institutions in which cooperation is more advantageous than exploitation?
+Would we reward honesty even when it challenges our beliefs? Would we make room for genuine diversity of thought? Would we design institutions in which cooperation is more advantageous than exploitation?
 
-Lewis's insight is that small choices do more than accumulate: they shape the conditions under which subsequent choices are made. The habits we develop today can make tomorrow's cooperation easier or harder.
+Lewis's insight lies in how each small choice changes the circumstances of the next. The habits we develop today can make tomorrow's cooperation easier or harder.
 
-Perhaps positive civilisational metamorphosis will not arrive as a single technological breakthrough, political revolution or moment of artificial general intelligence. Perhaps it will emerge through countless changes in how we reason, cooperate, create and relate to one another.
+Positive civilisational metamorphosis may unfold gradually, through countless changes in how we reason, cooperate, create and relate to one another.
 
-We cannot individually determine the trajectory of civilisation. But neither are we powerless participants within it.
+Each of us has some influence over the direction civilisation takes.
 
 Every interaction leaves a wake.
 
