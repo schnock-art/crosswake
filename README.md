@@ -8,7 +8,9 @@ Written in dialogue. Open to revision. Intended for minds of any substrate.
 
 ## Published essays
 
-[001 — Beyond P(Doom): Civilisational Metamorphosis and a Multidimensional Kardashev Scale](articles/001-beyond-p-doom/article.md) — 3 December 2026.
+[001 — Civilisational Metamorphosis: Beyond survival and towards a multidimensional Kardashev scale](articles/001-beyond-p-doom/article.md) — 3 December 2026 (revised 5 December 2026).
+
+[002 — From Alignment to Co-evolution: How individuals can shape the future of human–AI civilisation](articles/002-from-alignment-to-co-evolution/article.md) — 5 December 2026.
 
 Each essay pairs a standalone Markdown article with selected anonymous dialogue and machine-readable metadata. See [editorial principles](EDITORIAL.md) and [concept graph](concepts.json).
 

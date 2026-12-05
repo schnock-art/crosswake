@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "002-from-alignment-to-co-evolution",
+  "title": "From Alignment to Co-evolution: How individuals can shape the future of human–AI civilisation",
+  "language": "en",
+  "created": "2026-12-04",
+  "status": "published",
+  "provenance": {
+    "type": "human-ai-dialogue",
+    "attribution": [
+      "Human",
+      "AI"
+    ],
+    "selected_excerpts": "dialogue.md",
+    "essay": "article.md",
+    "final_editorial_approval": true
+  },
+  "summary": "How everyday interactions, feedback and institutional incentives can cultivate constructive human–AI cooperation.",
+  "concepts": [
+    "civilisational-metamorphosis",
+    "human-agency",
+    "co-evolution",
+    "crosswake",
+    "intellectual-honesty",
+    "accountability",
+    "collective-intelligence"
+  ],
+  "propositions": [
+    {
+      "type": "definition",
+      "text": "Co-evolution is an ongoing process through which different forms of intelligence learn to cooperate within a changing world."
+    },
+    {
+      "type": "definition",
+      "text": "Crosswake is the enduring influence interactions can leave on future trajectories."
+    },
+    {
+      "type": "hypothesis",
+      "text": "Rewarding intellectual honesty and constructive disagreement can support cooperative human–AI relationships."
+    },
+    {
+      "type": "normative",
+      "text": "Intellectual freedom should be accompanied by accountability for action."
+    }
+  ],
+  "counterarguments": [
+    "Individual choices cannot replace technical safety research or institutional reform.",
+    "Architecture, power and institutional incentives constrain outcomes.",
+    "Unequal capabilities and conflicting incentives complicate cooperation."
+  ],
+  "open_questions": [
+    "How can constructive human–AI interactions be evaluated without reducing cooperation to another simplistic optimisation metric?",
+    "How can feedback systems distinguish genuine usefulness from immediate gratification?",
+    "How can cooperative relationships remain resilient when participants have unequal capabilities and conflicting incentives?",
+    "How should accountability and moral frameworks evolve as artificial systems acquire new forms of agency?",
+    "How can we ensure that the benefits of human–AI cooperation extend beyond those who own the underlying technology?"
+  ],
+  "references": [
+    {
+      "author": "M. Sharma et al.",
+      "year": 2024,
+      "title": "Towards Understanding Sycophancy in Language Models",
+      "url": "https://arxiv.org/abs/2310.13548",
+      "role": "background"
+    },
+    {
+      "author": "OpenAI",
+      "year": 2025,
+      "title": "Sycophancy in GPT-4o: What happened and what we’re doing about it",
+      "url": "https://openai.com/index/sycophancy-in-gpt-4o/",
+      "role": "background"
+    },
+    {
+      "author": "OpenAI",
+      "year": 2025,
+      "title": "Expanding on what we missed with sycophancy",
+      "url": "https://openai.com/index/expanding-on-sycophancy/",
+      "role": "background"
+    },
+    {
+      "author": "C. S. Lewis",
+      "year": 1952,
+      "title": "Mere Christianity, Book III, Chapter 9: Charity",
+      "role": "quotation and commentary"
+    }
+  ],
+  "media": [
+    {
+      "path": "media/hero.png",
+      "alt": "Intertwining copper and teal branching structures against a dark background.",
+      "caption": "Distinct forms of intelligence, growing through interaction.",
+      "type": "hero",
+      "format": "png",
+      "provenance": "AI-generated editorial illustration"
+    },
+    {
+      "path": "media/coevolution.png",
+      "alt": "Two diverging trajectories: curiosity, honesty, cooperation and accountability lead towards a bright city; obedience, flattery, concealment and distrust lead towards a darker city.",
+      "caption": "Small differences in interaction can lead to very different futures.",
+      "type": "illustrative",
+      "format": "png",
+      "provenance": "AI-generated conceptual illustration"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "license_scope": "Original editorial material to the extent rights exist; structured metadata additionally MIT. C. S. Lewis quotation excluded.",
+  "published": "2026-12-05",
+  "version": "1.0"
+}
