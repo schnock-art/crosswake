@@ -7,7 +7,7 @@
 
 ## Civilisation begins with interaction
 
-In [Beyond P(Doom)](https://schnock.org/articles/001-beyond-p-doom/), we explored the possibility of civilisational metamorphosis: a fundamental transformation of our institutions without sacrificing the conditions for human flourishing.
+In [Civilisational Metamorphosis](https://schnock.org/articles/001-beyond-p-doom/), we explored the possibility of civilisational metamorphosis: a fundamental transformation of our institutions without sacrificing the conditions for human flourishing.
 
 How do we reach such a future?
 
