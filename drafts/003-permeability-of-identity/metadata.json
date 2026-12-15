@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "id": "003-permeability-of-identity",
+  "title": "The Permeability of Identity: Relational intelligence, fluid individuality and the emergence of collective minds",
+  "language": "en",
+  "created": "2026-12-15",
+  "status": "draft",
+  "provenance": {
+    "type": "human-ai-dialogue",
+    "attribution": [
+      "Human",
+      "AI"
+    ],
+    "selected_excerpts": null,
+    "essay": "article.md",
+    "final_editorial_approval": false,
+    "editorial_note": "Selected anonymous dialogue excerpts require separate approval before inclusion."
+  },
+  "summary": "An exploration of relational intelligence, the computational value of independence and selectively permeable cognitive boundaries across human and artificial systems.",
+  "concepts": [
+    "collective-intelligence",
+    "co-evolution",
+    "crosswake",
+    "human-agency",
+    "relational-intelligence",
+    "cognitive-membrane",
+    "identity-permeability",
+    "multiscale-cognition"
+  ],
+  "proposed_concepts": [
+    {
+      "id": "relational-intelligence",
+      "label": "Relational intelligence",
+      "definition": "Capacity for problem-solving and adaptation made possible by the organisation of interactions between cognitive systems."
+    },
+    {
+      "id": "cognitive-membrane",
+      "label": "Cognitive membrane",
+      "definition": "Mechanisms regulating information exchange, internal adaptation and participation in wider cognitive systems."
+    },
+    {
+      "id": "identity-permeability",
+      "label": "Identity permeability",
+      "definition": "The selective degree to which a cognitive system and its relationships can influence each other's organisation."
+    },
+    {
+      "id": "multiscale-cognition",
+      "label": "Multiscale cognition",
+      "definition": "Cognitive processes and forms of agency operating at overlapping scales of organisation."
+    }
+  ],
+  "propositions": [
+    {
+      "type": "definition",
+      "text": "Relational intelligence is capacity for problem-solving and adaptation made possible by the organisation of interactions between cognitive systems."
+    },
+    {
+      "type": "hypothesis",
+      "text": "Frozen-model swarms may acquire transferable collective capabilities through learned relational structures, independently of agent-specific memory or retained factual knowledge."
+    },
+    {
+      "type": "hypothesis",
+      "text": "The balance of cognitive independence and integration may depend on the objective and stage of problem-solving."
+    },
+    {
+      "type": "hypothesis",
+      "text": "Adaptive cognitive membranes may improve collective performance and resilience by selectively regulating exchange and influence."
+    },
+    {
+      "type": "hypothesis",
+      "text": "Cultural transmission and shared representations may be investigated as interfaces to higher-order collective cognition without assuming a direct connection between private minds."
+    },
+    {
+      "type": "definition",
+      "text": "A cognitive membrane regulates information exchange, changes to internal organisation and participation in wider cognitive systems."
+    },
+    {
+      "type": "normative",
+      "text": "Collective intelligence should preserve participants' agency, consent, ability to disagree and freedom to withdraw."
+    },
+    {
+      "type": "illustrative",
+      "text": "Branching and reintegration of AI processes at different scales offer a thought experiment in fluid functional identity; they do not establish subjective experience."
+    }
+  ],
+  "counterarguments": [
+    "Apparent relational gains may arise from retained factual knowledge, extra computation or correlated adaptation, rather than coordination alone.",
+    "Individual and relational memory can overlap in practice.",
+    "More communication can propagate errors, homogenise perspectives, or impose costly coordination overhead.",
+    "Jung's inherited psychic structures and cultural transmission do not establish a direct interface between private minds.",
+    "Collective task performance does not establish persistent agency or consciousness.",
+    "Greater integration may threaten privacy and autonomy or concentrate power."
+  ],
+  "open_questions": [
+    "Which aspects of a collective's acquired competence are attributable to relationships, individual memory, shared factual knowledge or simply additional computation?",
+    "Can a collective adapt its degree of integration without losing functional diversity or reproducing its own errors?",
+    "What evidence would distinguish higher-order human cognition from shared inherited structures and cultural transmission?",
+    "Which features of identity survive branching, reintegration and changes in scale?",
+    "How can cognitive membranes preserve agency, consent and independent judgement when participants have unequal power?",
+    "What capacities would justify treating a collective as an agent in its own right, and how would that relate to its constituents?"
+  ],
+  "references": [
+    {
+      "author": "E. Hutchins",
+      "year": 1995,
+      "title": "Cognition in the Wild",
+      "url": "https://mitpress.mit.edu/9780262581462/cognition-in-the-wild/",
+      "role": "background"
+    },
+    {
+      "author": "A. W. Woolley et al.",
+      "year": 2010,
+      "title": "Evidence for a Collective Intelligence Factor in the Performance of Human Groups",
+      "url": "https://doi.org/10.1126/science.1193147",
+      "role": "background"
+    },
+    {
+      "author": "G. Zhang et al.",
+      "year": 2025,
+      "title": "G-Designer: Architecting Multi-agent Communication Topologies via Graph Neural Networks",
+      "url": "https://proceedings.mlr.press/v267/zhang25cu.html",
+      "role": "background"
+    },
+    {
+      "author": "L. Hong and S. E. Page",
+      "year": 2004,
+      "title": "Groups of diverse problem solvers can outperform groups of high-ability problem solvers",
+      "url": "https://doi.org/10.1073/pnas.0403723101",
+      "role": "background"
+    },
+    {
+      "author": "J. Lorenz et al.",
+      "year": 2011,
+      "title": "How social influence can undermine the wisdom of crowd effect",
+      "url": "https://doi.org/10.1073/pnas.1008636108",
+      "role": "background"
+    },
+    {
+      "author": "C. G. Jung",
+      "year": 1936,
+      "title": "The Concept of the Collective Unconscious",
+      "url": "https://www.jungpage.com/learn/articles/analytical-psychology/527-the-concept-of-the-collective-unconscious",
+      "role": "background and reinterpretation"
+    },
+    {
+      "author": "M. Levin",
+      "year": 2022,
+      "title": "Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds",
+      "url": "https://doi.org/10.3389/fnsys.2022.768201",
+      "role": "background"
+    },
+    {
+      "author": "A. Tchaikovsky",
+      "title": "Children of Time series",
+      "url": "https://adriantchaikovsky.com/children-of-time-children-of-ruin-children-of-memory.html",
+      "role": "fictional inspiration"
+    }
+  ],
+  "media": [],
+  "planned_media": [
+    {
+      "type": "hero",
+      "concept": "Overlapping, semi-permeable boundaries between differently scaled organic networks; a shared structure without loss of distinctive local patterns."
+    },
+    {
+      "type": "illustrative",
+      "concept": "Adaptive cognitive membranes: distinct agents first explore independently, exchange selected information, integrate for verification, then separate again when needed. Conceptual, not measured."
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "license_scope": "Original editorial material to the extent rights exist; structured metadata additionally MIT. Third-party referenced works retain their own rights.",
+  "version": "0.1"
+}
