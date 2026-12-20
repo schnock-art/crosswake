@@ -1,6 +1,24 @@
 ---
 import { SITE, DESCRIPTION } from '../lib/content.mjs';
-const { title = 'Crosswake — Ideas leave traces', description = DESCRIPTION, canonical = SITE+'/', prefix = './', image, kind = 'website' } = Astro.props;
+const { title = 'Crosswake — Essays on AI, philosophy and civilisation', description = DESCRIPTION, canonical = SITE+'/', prefix = './', image, kind = 'website', essay } = Astro.props;
+const schema = essay ? {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  mainEntityOfPage: canonical,
+  headline: essay.title,
+  description,
+  image,
+  datePublished: essay.published,
+  dateModified: essay.revised || essay.published,
+  inLanguage: essay.language,
+  publisher: { '@type': 'Organization', name: 'Crosswake', url: SITE+'/' },
+} : canonical === SITE+'/' ? {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Crosswake',
+  url: canonical,
+  description,
+} : null;
 ---
 <!doctype html>
 <html lang="en">
@@ -9,6 +27,7 @@ const { title = 'Crosswake — Ideas leave traces', description = DESCRIPTION, c
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content={description} />
   <meta name="color-scheme" content="light dark" />
+  {schema && <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />}
   <title>{title}</title>
   <link rel="canonical" href={canonical} />
   <link rel="stylesheet" href={prefix+'site.css'} />
