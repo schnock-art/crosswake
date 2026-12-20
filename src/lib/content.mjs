@@ -34,7 +34,9 @@ export function renderArticle(a) {
   // Reviewed repository Markdown may contain HTML figure markup. Preserve it,
   // including the original display widths and click-through image links.
   const html = markdown.render(a.body.replace(/\[Selected dialogue\]\(dialogue\.md\)/g, '[Selected dialogue](dialogue/)'));
-  return html.replace(/<p align="center">\s*(<a href="media\/[^"]+"><img [^>]+><\/a>)\s*<\/p>\s*<p><em>([\s\S]*?)<\/em><\/p>/g,
+  return html
+    .replace(/<a href="\.\.\/([a-z0-9-]+)\/article\.md"/g, '<a href="../$1/"')
+    .replace(/<p align="center">\s*(<a href="media\/[^"]+"><img [^>]+><\/a>)\s*<\/p>\s*<p><em>([\s\S]*?)<\/em><\/p>/g,
     (_, image, caption) => '<figure class="article-figure">' + image + '<figcaption>' + caption + '</figcaption></figure>');
 }
 export function publishedGraph(list) {
