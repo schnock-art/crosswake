@@ -5,7 +5,7 @@ export function getStaticPaths() { return articles().map(a => ({params:{id:a.id}
 const { a } = Astro.props;
 const html = renderArticle(a);
 ---
-<Base title={a.meta.title+' | Crosswake'} description={a.summary} canonical={a.url} prefix="../../" image={a.hero ? a.url+a.hero.path : undefined} kind="article">
+<Base title={a.meta.title+' | Crosswake'} description={a.summary} canonical={a.url} prefix="../../" image={a.hero ? a.url+a.hero.path : undefined} kind="article" essay={a.meta}>
   <article class="essay">
     <header class="essay-header shell">
       <a class="back" href="../../">← All essays</a>
